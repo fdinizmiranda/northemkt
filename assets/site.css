@@ -297,3 +297,8 @@ dialog .miudo{font-size:14px;margin-top:16px}
 .cookies .btn{min-height:44px;padding:9px 20px;font-size:15px}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* fotos dos sócios */
+.socio{overflow:hidden}
+.socio img{width:calc(100% + 68px);max-width:none;margin:-34px -34px 28px;aspect-ratio:5/4;object-fit:cover;object-position:50% 0}
+@media(max-width:760px){.socio img{width:calc(100% + 44px);margin:-26px -22px 24px}}
