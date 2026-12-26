@@ -306,3 +306,6 @@ dialog .miudo{font-size:14px;margin-top:16px}
 /* alinha a altura dos rostos nas duas fotos */
 .socio img[src*=fernando]{object-position:50% 16%}
 .socio img[src*=patrick]{padding-top:6.6%;background:linear-gradient(90deg,rgb(1,14,4),rgb(1,14,5),rgb(1,14,5),rgb(2,15,5),rgb(1,16,5),rgb(2,19,7),rgb(2,20,8),rgb(3,21,9),rgb(3,21,9),rgb(2,20,8),rgb(2,20,8))}
+
+/* zoom para igualar o tamanho dos rostos */
+.socio img[src*=patrick]{transform:scale(1.15);transform-origin:0 24%;clip-path:inset(3.13% 13.04% 9.91% 0)}
