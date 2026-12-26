@@ -1,0 +1,45 @@
+name: Organizar pastas
+on:
+  push:
+    paths: [".github/workflows/organizar.yml"]
+permissions:
+  contents: write
+jobs:
+  organizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mover arquivos
+        run: |
+          set -e
+          mkdir -p assets/fonts _gerador/artigos
+          mv capa-*.svg og-*.jpg logo-northe*.svg simbolo-northe.svg site.css site.js diagnostico.js assets/
+          mv *.woff2 assets/fonts/
+          mv build.py capas.py config.py conteudo.py _gerador/
+          mv anuncio-nao-salva-oferta-confusa.html bio-do-instagram-para-negocio-local.html checklist-antes-de-anunciar.html instagram-bonito-nao-paga-boleto.html quanto-investir-em-anuncios-no-instagram.html trafego-pago-ou-organico.html _gerador/artigos/
+          echo northemkt.com.br > CNAME
+          sed -i 's|^SITE = .*|SITE = "https://northemkt.com.br"      # domínio do site, sem barra no fim|' _gerador/config.py
+          cat > /tmp/sec.md <<'FIM'
+          ## Publicação
+
+          1. O domínio é `northemkt.com.br` e já está no arquivo `CNAME`.
+          2. No GitHub, em Settings > Pages, publique a partir da branch `main`, pasta `/ (root)`.
+          3. Cadastre os registros de DNS no Registro.br e, quando o domínio responder, marque "Enforce HTTPS".
+          4. No Google Search Console, envie `sitemap.xml`.
+          5. Google Analytics é opcional: preencha `GA_ID` em `_gerador/config.py` e rode `python3 _gerador/build.py`. O aviso de cookies passa a aparecer sozinho.
+
+          FIM
+          python3 - <<'FIM'
+          s=open('README.md').read()
+          a=s.index('## Antes de publicar'); b=s.index('## Novo artigo')
+          open('README.md','w').write(s[:a]+open('/tmp/sec.md').read()+s[b:])
+          FIM
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Organiza os arquivos em pastas e adiciona CNAME"
+          git push
+      - name: Conferir
+        run: |
+          git rm -rq --cached .github
+          test "$(git write-tree)" = "fff80e659ea88085e7ed18f58ba4db0ad7a82a44" && echo CONFERE
