@@ -26,7 +26,13 @@ def verba():
     for i,h in enumerate([2,3,4,6,7,9]):
         for j in range(h): s+=f'<g transform="translate({150+i*100} {370-j*27})"><path d="M-38 0v18a38 12 0 0 0 76 0V0z" fill="{E}"/><ellipse rx="38" ry="12" fill="{V}" stroke="#010e05" stroke-width="3"/></g>'
     return s
-CAPAS={"instagram-bonito-nao-paga-boleto":(boleto,"Boleto com um coração de curtida e um código de barras"),"anuncio-nao-salva-oferta-confusa":(confusa,"Megafone ampliando um rabisco"),"checklist-antes-de-anunciar":(checklist,"Lista com quatro de cinco itens marcados"),"trafego-pago-ou-organico":(pagoorg,"Duas linhas: uma sobe rápido e cai, outra sobe aos poucos"),"bio-do-instagram-para-negocio-local":(bio,"Perfil com três linhas de bio em destaque"),"quanto-investir-em-anuncios-no-instagram":(verba,"Pilhas de moedas crescendo da esquerda para a direita")}
+def escolher():
+    s=''
+    for i in range(7):
+        x=130+i*90; y=300-[0,34,62,84,100,110,116][i]
+        s+=f'<circle cx="{x}" cy="{y}" r="24" fill="{V if i<6 else B}"/><path d="M{x-9} {y}l7 8 12-15" fill="none" stroke="#010e05" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
+    return f'<path d="M130 300C300 230 480 190 670 184" fill="none" stroke="{L}" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round"/>{s}{seta(670,96,.55)}'
+CAPAS={"como-escolher-agencia-de-marketing-em-curitiba":(escolher,"Caminho com sete pontos marcados até a seta da Northe"),"instagram-bonito-nao-paga-boleto":(boleto,"Boleto com um coração de curtida e um código de barras"),"anuncio-nao-salva-oferta-confusa":(confusa,"Megafone ampliando um rabisco"),"checklist-antes-de-anunciar":(checklist,"Lista com quatro de cinco itens marcados"),"trafego-pago-ou-organico":(pagoorg,"Duas linhas: uma sobe rápido e cai, outra sobe aos poucos"),"bio-do-instagram-para-negocio-local":(bio,"Perfil com três linhas de bio em destaque"),"quanto-investir-em-anuncios-no-instagram":(verba,"Pilhas de moedas crescendo da esquerda para a direita")}
 def svg(slug):
     circ=''.join(f'<circle cx="400" cy="225" r="{r}" fill="none" stroke="#0f3f1f" stroke-width="2"/>' for r in (150,250,350,450))
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450"><rect width="800" height="450" fill="#06200f"/>{circ}{CAPAS[slug][0]()}</svg>'

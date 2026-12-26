@@ -23,9 +23,9 @@ SERVICOS = [
    ("E os vídeos?","<p>Os reels são editados a partir de vídeos que você grava no celular. Enviamos a orientação do que filmar, e a ideia é gravar tudo em um único período do dia. Se faltar material em algum mês, ajustamos a proporção entre vídeos e artes dentro do mesmo escopo.</p>"),
    ("Como contratar","<p>O conteúdo faz parte do <a href=\"piloto-conteudo-e-trafego.html\">piloto de 60 dias</a>, junto com a campanha. É assim que começamos com clientes novos, porque um lado alimenta o outro.</p>")],
   faq=[("Preciso aparecer nos vídeos?","Ajuda bastante, porque as pessoas confiam em gente. Mas também funcionam vídeos do serviço sendo feito, da equipe e do espaço."),("Quantos ajustes posso pedir?","Uma rodada por peça, dentro do que foi aprovado no calendário."),("Vocês respondem os comentários?","Não. O atendimento fica com a sua equipe, que conhece preço, agenda e cliente.")]),
- dict(slug="trafego-pago-meta-ads", nome="Tráfego pago no Meta Ads", titulo="Tráfego pago para negócios locais em Curitiba: Meta Ads | Northe",
-  desc="Campanhas de Meta Ads para negócios locais, com verba na sua conta, aprovação antes de ir ao ar e otimização semanal. Sem promessa de venda garantida.",
-  h1="Anúncio com objetivo, limite e acompanhamento",
+ dict(slug="trafego-pago-meta-ads", nome="Tráfego pago no Meta Ads", titulo="Tráfego pago em Curitiba: gestão de Meta Ads | Northe",
+  desc="Tráfego pago em Curitiba: campanhas de Meta Ads com verba na sua conta, aprovação antes de ir ao ar e otimização semanal. Sem promessa de venda garantida.",
+  h1="Tráfego pago em Curitiba, com objetivo e acompanhamento",
   intro="Campanhas no Instagram e no Facebook para colocar a sua oferta na frente de quem está perto e ainda não conhece você.",
   zap="Quero falar sobre tráfego pago", resumo="Campanha de Meta Ads na sua conta, ajustada toda semana.",
   blocos=[
@@ -81,5 +81,5 @@ FAQ = [
  ("Vocês garantem vendas?","Não, e desconfie de quem garante. A venda também depende de preço, atendimento e procura. Garantimos a entrega do escopo, a otimização semanal e a leitura clara dos números."),
  ("Preciso gravar vídeos?","Sim, vídeos simples de celular. Enviamos a orientação e você grava tudo de uma vez. A edição é por nossa conta."),
  ("De quem é a conta de anúncios?","Da sua empresa, com a sua forma de pagamento. Nenhuma campanha entra no ar nem aumenta de verba sem a sua aprovação."),
- ("Vocês atendem fora de Curitiba?","Nosso foco é Curitiba. Como o trabalho e as reuniões podem ser on-line, chame para conversar se a sua empresa fica em outra cidade."),
+ ("Vocês atendem fora de Curitiba?","Sim, atendemos Curitiba e região metropolitana, e podemos ir até a sua empresa. Se você está em outra cidade, chame para conversar."),
 ]

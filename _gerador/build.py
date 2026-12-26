@@ -23,7 +23,7 @@ for a in arts:
 def capa(a): return f"assets/capa-{a['slug']}.svg" if a["slug"] in capas.CAPAS else "assets/og-northe.jpg"
 def alt(a): return capas.CAPAS[a["slug"]][1] if a["slug"] in capas.CAPAS else ""
 
-EMP={"@type":"ProfessionalService","@id":SITE+"/#empresa","name":"Northe Marketing","url":SITE+"/","logo":SITE+"/android-chrome-512x512.png","image":SITE+"/assets/og-northe.jpg","description":"Agência de marketing em Curitiba para negócios locais. Conteúdo para Instagram e tráfego pago no Meta Ads.","email":EMAIL,"telephone":"+"+WHATS,"address":{"@type":"PostalAddress","addressLocality":"Curitiba","addressRegion":"PR","addressCountry":"BR"},"areaServed":{"@type":"City","name":"Curitiba"},"sameAs":[INSTA],"knowsAbout":["Conteúdo para Instagram","Tráfego pago","Meta Ads","Marketing para negócios locais"],"founder":[{"@type":"Person","name":"Fernando Miranda"},{"@type":"Person","name":"Patrick Fraga"}]}
+EMP={"@type":"ProfessionalService","@id":SITE+"/#empresa","name":"Northe Marketing","url":SITE+"/","logo":SITE+"/android-chrome-512x512.png","image":SITE+"/assets/og-northe.jpg","description":"Agência de marketing em Curitiba para negócios locais. Conteúdo para Instagram e tráfego pago no Meta Ads.","email":EMAIL,"telephone":"+"+WHATS,"address":{"@type":"PostalAddress","addressLocality":"Curitiba","addressRegion":"PR","addressCountry":"BR"},"areaServed":[{"@type":"City","name":"Curitiba"},{"@type":"AdministrativeArea","name":"Região Metropolitana de Curitiba"}],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"18:00"},"sameAs":[INSTA],"knowsAbout":["Conteúdo para Instagram","Tráfego pago","Meta Ads","Marketing para negócios locais"],"founder":[{"@type":"Person","name":"Fernando Miranda"},{"@type":"Person","name":"Patrick Fraga"}]}
 def faqld(f): return {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":r}} for q,r in f]}
 def trilha(*it):
     ld={"@type":"BreadcrumbList","itemListElement":[dict({"@type":"ListItem","position":i+1,"name":n},**({"item":f"{SITE}/{'' if u=='index.html' else u}"} if u else {})) for i,(n,u) in enumerate(it)]}
@@ -84,7 +84,7 @@ def pagina(arq,titulo,desc,corpo,ld=(),atual="",og="assets/og-northe.jpg",tipo="
 {corpo}
 </main>
 ''' + ('' if limpo else f'''<footer class="rodape"><div class="wrap"><div class="colunas">
-<div><img src="assets/logo-northe.svg" alt="Northe" width="170" height="52"><p>Agência de marketing em Curitiba/PR para negócios locais.</p></div>
+<div><img src="assets/logo-northe.svg" alt="Northe" width="170" height="52"><p>Agência de marketing em Curitiba/PR para negócios locais.</p><p style="margin-top:10px">Atendemos Curitiba e região metropolitana, de segunda a sexta, das 8h às 18h.</p></div>
 <nav aria-label="Serviços"><h2>Serviços</h2>{"".join(f'<a href="{s["slug"]}.html">{s["nome"]}</a><br>' for s in SERVICOS)}<a href="diagnostico.html">Diagnóstico do perfil</a></nav>
 <nav aria-label="Segmentos"><h2>Segmentos</h2>{"".join(f'<a href="{s["slug"]}.html">{s["nome"]}</a><br>' for s in SEGMENTOS)}</nav>
 <div><h2>Contato</h2><a href="{zap()}" target="_blank" rel="noopener">WhatsApp {WHATS_TXT}</a><br><a href="{INSTA}" target="_blank" rel="noopener">Instagram @northemkt</a><br><a href="mailto:{EMAIL}">{EMAIL}</a></div>
