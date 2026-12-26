@@ -1,5 +1,5 @@
 # Dados que aparecem no site inteiro. Mude aqui e rode: python3 _gerador/build.py
-SITE = "https://northemkt.com.br"      # PROVISÓRIO: troque pelo domínio definitivo, sem barra no fim
+SITE = "https://northemkt.com.br"      # domínio do site, sem barra no fim
 WHATS = "5541998281890"                 # número da bio do @northemkt
 WHATS_TXT = "(41) 99828-1890"
 EMAIL = "northemkt@gmail.com"

@@ -2,14 +2,13 @@
 
 Site estático (HTML, CSS e JavaScript), no mesmo modelo do blindcorpseg: basta publicar no GitHub Pages.
 
-## Antes de publicar
+## Publicação
 
-1. Abra `_gerador/config.py` e troque `SITE` pelo domínio definitivo. O atual, `northemkt.com.br`, é provisório.
-2. Confira WhatsApp e e-mail no mesmo arquivo.
-3. Se tiver Google Analytics, preencha `GA_ID`. O aviso de cookies passa a aparecer sozinho.
-4. Rode `python3 _gerador/build.py`. Isso atualiza todas as páginas, o sitemap, o robots.txt e o llms.txt.
-5. Envie tudo para o repositório, ative o GitHub Pages e crie o arquivo `CNAME` com o domínio.
-6. No Google Search Console, envie `sitemap.xml`.
+1. O domínio é `northemkt.com.br` e já está no arquivo `CNAME`.
+2. No GitHub, em Settings > Pages, publique a partir da branch `main`, pasta `/ (root)`.
+3. Cadastre os registros de DNS no Registro.br e, quando o domínio responder, marque "Enforce HTTPS".
+4. No Google Search Console, envie `sitemap.xml`.
+5. Google Analytics é opcional: preencha `GA_ID` em `_gerador/config.py` e rode `python3 _gerador/build.py`. O aviso de cookies passa a aparecer sozinho.
 
 ## Novo artigo
 
