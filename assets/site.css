@@ -302,3 +302,7 @@ dialog .miudo{font-size:14px;margin-top:16px}
 .socio{overflow:hidden}
 .socio img{width:calc(100% + 68px);max-width:none;margin:-34px -34px 28px;aspect-ratio:5/4;object-fit:cover;object-position:50% 0}
 @media(max-width:760px){.socio img{width:calc(100% + 44px);margin:-26px -22px 24px}}
+
+/* alinha a altura dos rostos nas duas fotos */
+.socio img[src*=fernando]{object-position:50% 16%}
+.socio img[src*=patrick]{padding-top:6.6%;background:linear-gradient(90deg,rgb(1,14,4),rgb(1,14,5),rgb(1,14,5),rgb(2,15,5),rgb(1,16,5),rgb(2,19,7),rgb(2,20,8),rgb(3,21,9),rgb(3,21,9),rgb(2,20,8),rgb(2,20,8))}
